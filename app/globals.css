@@ -68,3 +68,36 @@ html {
     padding-bottom: 56px;
   }
 }
+
+/* Explore — Keep entity names black */
+.workspace .entityButton {
+  color: #000;
+  -webkit-text-fill-color: #000;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Preserve existing secondary text color */
+.workspace .entityButton small {
+  color: #6a6c65;
+  -webkit-text-fill-color: #6a6c65;
+}
+
+/* Explore — Keep text caret black */
+.ask textarea {
+  color: #000;
+  caret-color: #000;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Explore — Keep focused text box outline black */
+.ask textarea:focus,
+.ask textarea:focus-visible {
+  border-color: #000;
+  outline: 1px solid #000;
+  outline-offset: 0;
+  box-shadow: none;
+}
