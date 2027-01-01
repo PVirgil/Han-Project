@@ -101,3 +101,39 @@ html {
   outline-offset: 0;
   box-shadow: none;
 }
+/* HAN | Append at the end of app/globals.css, outside all media queries. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body { font-size: 16px; }
+.nav nav { font-size: 14px; }
+
+/* Keep the full-size labels and let the header grow when space runs out. */
+.nav {
+  min-height: 74px;
+  height: auto;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding-block: 10px;
+}
+.brand { white-space: nowrap; }
+.nav nav { flex-wrap: wrap; }
+@media (max-width: 400px) {
+  .nav { justify-content: center; }
+  .nav nav { flex-basis: 100%; justify-content: center; }
+}
+
+/* Home, Timeline and Sources */
+.card small, .entity small, .timeline small { font-size: 13.3333px; }
+.timeline h2, .sourceList h2 { font-size: 24px; }
+main { overflow-wrap: anywhere; }
+
+/* Explore */
+.workspace h3 { font-size: 18.72px; }
+.workspace .entityButton, .ask .button { font-size: 14px; }
+.workspace .entityButton small { font-size: 12px; }
+.ask textarea, .answer p { font-size: 16px; }
+.ask textarea::placeholder { font-size: inherit; }
+.notice, footer { font-size: 13px; }
